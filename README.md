@@ -3,7 +3,7 @@
 <!-- oeis-status:begin -->
 **OEIS status: not submitted; no A-number yet** (lab registry, 29 Nov 2026).
 
-- A______, maximal no-three-in-line subsets up to the symmetries of the square: **verified** (2026-11-13: verified: guide count n = 1..9). Certificate: complete.
+- A______, maximal no-three-in-line subsets up to the symmetries of the square: **verified** (2026-11-29: literature search (LITERATURE-SEARCH.md): partly-known. Smallest sets up to symmetry published (Aichholzer, Eppstein and Hainzl, Table 1), largest are A000769; the totals not found elsewhere). Certificate: complete.
 
 Rules and the full registry: [athanor-oeis](https://github.com/iwasborninbali/athanor-oeis/blob/main/REGISTRY.md).
 <!-- oeis-status:end -->
