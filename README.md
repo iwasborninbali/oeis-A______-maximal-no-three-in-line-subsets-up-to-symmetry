@@ -1,7 +1,7 @@
 # OEIS candidate (no A-number yet): maximal no-three-in-line subsets up to symmetry
 
 <!-- oeis-status:begin -->
-**OEIS status: not submitted; no A-number yet** (lab registry, 4 Dec 2026).
+**OEIS status: not submitted; no A-number yet** (lab registry, 5 Dec 2026).
 
 - A______, maximal no-three-in-line subsets up to the symmetries of the square: **verified** (2026-11-29: literature search (LITERATURE-SEARCH.md): partly-known. Smallest sets up to symmetry published (Aichholzer, Eppstein and Hainzl, Table 1), largest are A000769; the totals not found elsewhere). Certificate: complete.
 
